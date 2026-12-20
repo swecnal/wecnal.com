@@ -5,6 +5,10 @@
       "destination": "https://admin.lance.net/api/media/wecnal.com"
     },
     {
+      "source": "/media/",
+      "destination": "https://admin.lance.net/api/media/wecnal.com"
+    },
+    {
       "source": "/media/:path*",
       "destination": "https://admin.lance.net/api/media/wecnal.com/:path*"
     },
