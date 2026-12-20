@@ -1,6 +1,14 @@
 {
   "rewrites": [
     {
+      "source": "/media",
+      "destination": "https://admin.lance.net/api/media/wecnal.com"
+    },
+    {
+      "source": "/media/:path*",
+      "destination": "https://admin.lance.net/api/media/wecnal.com/:path*"
+    },
+    {
       "source": "/:slug",
       "destination": "https://admin.lance.net/api/forward/wecnal.com/:slug"
     }
